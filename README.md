@@ -16,13 +16,13 @@ Répondre à trois questions qu'une équipe BI se pose au quotidien :
 
 | Fichier | Rôle |
 | --- | --- |
-| `generate_data.py` | Script Python qui génère les données simulées |
+| `generate_support_tickets.py` | Script Python qui génère les données simulées |
 | `fact_tickets.csv` | Table de faits : 1 500 tickets sur 12 mois |
 | `dim_categories.csv` | 5 catégories d'incident |
 | `dim_equipes.csv` | 6 équipes utilisatrices |
 | `dim_rapports.csv` | 9 rapports |
 | `dim_date.csv` | Calendrier (365 jours) |
-| `Pilotage_support_PowerBI.pdf` | Export du rapport (2 pages) |
+| `Dashboard pilotage support.pdf` | Export du rapport (2 pages) |
 
 ## Modèle de données
 
