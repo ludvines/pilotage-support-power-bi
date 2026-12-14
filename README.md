@@ -70,7 +70,7 @@ Nombre de tickets = COUNTROWS('fact_tickets')
 
 ## Reproduire le projet
 
-1. Lancer `python generate_data.py` pour régénérer les CSV (ou utiliser ceux du dépôt).
+1. Lancer `python generate_support_tickets.py` pour régénérer les CSV (ou utiliser ceux du dépôt).
 2. Importer les 5 CSV dans Power BI.
 3. Créer les relations plusieurs-à-un entre `fact_tickets` et les dimensions.
 4. Recréer les mesures DAX ci-dessus et les visuels.
